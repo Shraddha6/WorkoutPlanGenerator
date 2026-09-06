@@ -1,57 +1,54 @@
-# AI Workout Plan Generator
+# Project Title
 
-A Streamlit app that generates personalized weekly workout plans.
+## Project Overview
 
----
+Provide a brief description of what the project does, its main features, and the problems it solves. This section should give readers a clear understanding of the purpose and scope of the project.
 
-## Project Structure
+## Installation
 
-```
-WorkoutPlanGenerator/
-├── app.py                  # Streamlit UI
-├── workout_generator.py    # Groq API call + validation logic
-├── prompt_builder.py       # LangChain prompt template
-├── config.py               # Constants and WorkoutInputs dataclass
-├── .env                    # API key (not committed)
-└── requirements.txt
-```
+### Prerequisites
+- List any required software, libraries, or tools (e.g., Python >=3.8, Node.js, Docker).
 
----
-
-## Setup
-
-**1. Clone the repo and install dependencies**
+### Steps
 ```bash
+# Clone the repository
+git clone https://github.com/yourusername/your-repo.git
+cd your-repo
+
+# Install dependencies (example for Python)
 pip install -r requirements.txt
 ```
 
-**2. Add your Groq API key to `.env`**
-```
-GROQ_API_KEY=your_groq_api_key_here
-```
+Provide additional platform-specific instructions if necessary.
 
-**3. Run the app**
+## Usage
+
+Explain how to run the project, including example commands and expected output.
 ```bash
-streamlit run app.py
+# Example command to start the application
+python main.py
 ```
 
----
+Include code snippets, configuration options, and tips for common tasks.
 
-## What it collects
+## Contribution Guidelines
 
-| Input | Type |
-|-------|------|
-| Fitness goal | Dropdown |
-| Experience level | Dropdown |
-| Days available per week | Slider (1–7) |
-| Equipment access | Dropdown |
-| Injuries / limitations | Optional text |
+We welcome contributions! Please follow these steps:
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix:
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+3. Make your changes and ensure the code passes all tests.
+4. Commit your changes with clear commit messages.
+5. Push the branch to your fork:
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+6. Open a pull request describing your changes.
 
----
+Please adhere to the project's coding style and include appropriate documentation and tests.
 
-## Tech Stack
+## License
 
-- **Python** — type hints, dataclasses, try/except error handling
-- **Streamlit** — single-page UI
-- **LangChain** — `ChatPromptTemplate` for structured prompt building
-- **Groq** — LLM inference 
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details. 
